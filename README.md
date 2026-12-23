@@ -14,8 +14,8 @@ Before running the project, make sure you have installed:
 
 **Clone the repository**
    ```bash
-   git clone https://github.com/itsMehrnaz/doctor-prescription-app.git
-   cd doctor-prescription-app
+   git clone https://github.com/itsMehrnaz/BasicDrugstoreNetwork-flutter
+   cd BasicDrugstoreNetwork-flutter
 ```
 
 ```
